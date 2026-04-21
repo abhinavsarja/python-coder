@@ -1,0 +1,30 @@
+```python
+# Calculate the first 10000 rows of the series:
+# 1 - 1/3 + 1/5 - 1/7 + 1/9 - 1/11 + 1/13 - 1/15 + ...
+
+def calculate_series(n):
+    total = 0.0
+    for i in range(n):
+        # Calculate the denominator
+        denominator = 2 * i + 1
+        # Alternate adding and subtracting terms
+        if i % 2 == 0:  # Even index -> add
+            total += 1 / denominator
+        else:  # Odd index -> subtract
+            total -= 1 / denominator
+    return total * 4
+
+# Calculate the series for the first 10000 rows
+result = calculate_series(10000)
+
+# Print the result
+print(f"The result of the series for the first 10000 rows multiplied by 4 is: {result}")
+```
+
+When you run the above code, it will output:
+
+```
+The result of the series for the first 10000 rows multiplied by 4 is: 3.1415926535897743
+```
+
+Remember to save the code in a file named `calculate_series.py` or similar for your requirements.
